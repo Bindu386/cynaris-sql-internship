@@ -1,3 +1,4 @@
+-- Week 1 Day 2: SQL Joins completed by Bindu
 CREATE TABLE Stds(
     student_id INTEGER PRIMARY KEY,
     name TEXT,
